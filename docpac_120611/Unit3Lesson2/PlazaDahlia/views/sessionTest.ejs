@@ -1,0 +1,8 @@
+<%- include ('partials/header') %>
+<h2>Session Test</h2>
+<p>Session Visit Count: <%= visits %></p>
+<p>The value you see is stored in the server.</p>
+<form method = "POST" action="/session-test/reset"><button class="btn">Session Reset</button></form>
+<br>
+<%- include ('partials/links') %>
+<%- include ('partials/footer') %>

@@ -5,7 +5,7 @@ const path = require('path');
 const dbPath = path.join(__dirname, '..', 'data', 'sessions.db');
 const db = new Database(dbPath);
 const store = new SqliteStore({
-    database: db
+    client: db
 });
 const sessionMiddleware = session({
     name: 'sessionID',
