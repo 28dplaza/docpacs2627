@@ -1,0 +1,5 @@
+socket-chat/
+node_modules/
+.env
+data/
+chat.db
